@@ -43,6 +43,11 @@
     min-height: 44px; padding: 0 18px; font-size: 18px; color: #ffd95a; background: rgba(10, 13, 7, .62); border-radius: 6px; visibility: hidden; opacity: 0; transition: opacity .4s;
   }
   .lesson #replay.on { visibility: visible; opacity: 1; }
+  #loops { position: fixed; left: 0; right: 0; bottom: calc(max(3.6vh, env(safe-area-inset-bottom)) + 40px); display: none; justify-content: center; gap: 14px; pointer-events: none; }
+  .dreaming #loops { display: flex; }
+  #loops button { min-height: 48px; padding: 0 20px; font-size: 19px; background: rgba(10, 13, 7, .68); border-radius: 6px; visibility: hidden; opacity: 0; transition: opacity .3s; pointer-events: auto; }
+  #loops #keep { color: #ffd95a; }
+  #loops .on { visibility: visible; opacity: 1; }
   #plate {
     position: fixed; left: 0; right: 0; bottom: max(5vh, env(safe-area-inset-bottom)); text-align: center; pointer-events: none;
     opacity: 0; transition: opacity 2.4s; text-shadow: 0 1px 12px #000, 0 0 4px #000;
@@ -66,6 +71,7 @@
 <nav><button id="leave">回到画纸</button><button id="mute" aria-pressed="false">关声音</button></nav>
 <div id="parts" aria-label="四个声部"><span>女高</span><span>女中</span><span>男高</span><span>男低</span></div>
 <button id="replay">再听一遍</button>
+<div id="loops"><button id="keep">留下这段</button><button id="drop">拿掉一段</button></div>
 <p id="hint" aria-live="polite"></p>
 <div id="plate"><h1>红伞伞</h1><p>水彩，Melody 画</p></div>
 <noscript>这幅画需要打开浏览器的 JavaScript 才能走进去。</noscript>
@@ -84,6 +90,6 @@
   })();
   window.addEventListener('error', function (e) { if (e.message) boot.fail('出了点问题，没能打开。（' + e.message + '）'); });
 </script>
-<script src="./app-DHPUTPFZ.js" onerror="boot.fail('画没有加载完整，可能是网络断了一下。')"></script>
+<script src="./app-UJBEJVTW.js" onerror="boot.fail('画没有加载完整，可能是网络断了一下。')"></script>
 </body>
 </html>
